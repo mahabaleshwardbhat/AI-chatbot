@@ -1,0 +1,27 @@
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #343541;
+  color: white;
+  overflow: hidden;
+}
+
+button {
+  cursor: pointer;
+}
+
+input {
+  outline: none;
+}
